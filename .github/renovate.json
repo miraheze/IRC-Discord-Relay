@@ -14,6 +14,7 @@
 	"automerge": true,
 	"automergeType": "branch",
 	"prHourlyLimit": 0,
+	"separateMajorMinor": false,
 	"packageRules": [
 		{
 			"matchManagers": [
