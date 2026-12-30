@@ -7,10 +7,19 @@
 		"dependencies"
 	],
 	"enabledManagers": [
-		"github-actions"
+		"github-actions",
+		"nuget"
 	],
 	"dependencyDashboard": false,
 	"automerge": true,
 	"automergeType": "branch",
-	"prHourlyLimit": 0
+	"prHourlyLimit": 0,
+	"packageRules": [
+		{
+			"matchManagers": [
+				"nuget"
+			],
+			"automerge": false
+		}
+	]
 }
